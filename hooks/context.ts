@@ -53,6 +53,10 @@ export function registerContextHook(api: OpenClawPluginApi, state: PluginState):
             tokens: 2000,
             peerTarget: participantPeer,
             peerPerspective: agentPeer,
+            representationOptions: {
+              maxConclusions: 25,
+              includeMostFrequent: true,
+            },
           });
         } catch (e: unknown) {
           const isNotFound =
